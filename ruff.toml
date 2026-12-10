@@ -1,0 +1,9 @@
+target-version = "py312"
+extend-exclude = ["datasets", "mobile/node_modules", "mobile/dist"]
+
+[lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+# The standalone integration runners add the repository root before importing VNS.
+[lint.per-file-ignores]
+"tests/{catalog_migration,pilot_workflows,browser_workflow}.py" = ["E402"]

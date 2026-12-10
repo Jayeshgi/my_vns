@@ -1,0 +1,26 @@
+{
+  "HONDA": [
+    "AMAZE",
+    "CITY",
+    "ELEVATE",
+    "ZR-V"
+  ],
+  "HYUNDAI": [
+    "AURA",
+    "CRETA",
+    "CRETA N LINE",
+    "VENUE",
+    "VERNA"
+  ],
+  "MARUTI": [
+    "BALENO",
+    "BREZZA",
+    "DZIRE",
+    "SWIFT",
+    "WAGON R"
+  ],
+  "TATA": [
+    "NEXON",
+    "PUNCH"
+  ]
+}

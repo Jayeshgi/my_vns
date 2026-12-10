@@ -1,0 +1,3 @@
+-r ../requirements.txt
+-r requirements-onnx.txt
+pillow==13.0.0
